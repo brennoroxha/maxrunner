@@ -1,0 +1,19 @@
+project_id = "ufyjdtdkrinmqwczaoxx"
+
+[functions.create-pix-payment]
+verify_jwt = false
+
+[functions.check-pix-status]
+verify_jwt = false
+
+[functions.bestfy-webhook]
+verify_jwt = false
+
+[functions.check-admin]
+verify_jwt = false
+
+[functions.admin-transactions]
+verify_jwt = false
+
+[functions.sync-bestfy-transactions]
+verify_jwt = false
